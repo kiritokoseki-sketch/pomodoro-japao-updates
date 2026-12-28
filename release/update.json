@@ -1,485 +1,65 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.5.4",
-  "tag": "v0.5.4",
+  "version": "0.6.0",
+  "tag": "v0.6.0",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-28T05:58:39.400Z",
+  "generatedAt": "2026-12-28T08:39:30.286Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.5.4-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.0-Setup.exe",
     "kind": "installer",
-    "size": 80940060,
-    "sha256": "717a9587a320277b97d20869bef38c68fb608928b44d595c81242894fd7f8ca3",
+    "size": 8352539,
+    "sha256": "ec00a8324cf549cfe12dffd11971a1e2f744828eefac402f032180b78a9a5ae3",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-001.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "e46eb1f7492c8e68d205573dcda4e0b9d8db3b124889d6ba7a4e4bfd677dbb97"
+        "sha256": "980c820ac146c72b89de9271da4bd7bd2f86918eb794f4949d9b833262462aa3"
       },
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-002.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "c6d3d9ef523bab7eb3898810af61fcab2defe56c8e320ae748a60d8e349c336f"
+        "sha256": "eee1d7733354f843948938a225ec4c3527403650017c4e02828c00b86c3f8a54"
       },
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-003.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "49c580bb13cf89554499bc534ec1671175edc4b1ac0ccc5fcb2446e413984966"
+        "sha256": "90c2b6c27965c7489e73d8a422b83b3c2cb1e84c6a25e8898ce1f4ccbc03040c"
       },
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-004.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "aa8bdf2e96b00b5f3981c51ece0093eaa488eac279ad0966adeab47190adfe56"
+        "sha256": "2a6cf9804025a4f40de83ab01f8a1c802a9bdf8f19b44f7e83e9c390d710cfb7"
       },
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-005.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "ed3d18f34ac18eb5819e7f2c25f04717f19f870a1218753ef17a20b53efa90d8"
+        "sha256": "51c786a802c7c534b514e1ddc40faff1dabf0622deb348cda6f707253f0943ba"
       },
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-006.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "e18b7659b774a96824709fad849fb83cd66042921224125ebecad34647791300"
+        "sha256": "791cb7d851cf06d2e985a0db27580cda0f45ac1b83960a8a31c08dacdd885c5a"
       },
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-007.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "7745cef0221416dcdfcc8131a6aa933359a0ba62a48e023dcdc910d986934905"
+        "sha256": "c56ec6fed307652048ed5772c5582f3803f869ca186be33e4b2f755d92df0450"
       },
       {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-008.b64",
+        "name": "Pomodoro-Japao-0.6.0-Setup.exe.part-008.b64",
         "order": 8,
-        "size": 1048576,
-        "sha256": "7fef6b4a2981ed9b3b7ffd7de268158dc4bd2646b0d5129a26e8a6e87eed5dc0"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-009.b64",
-        "order": 9,
-        "size": 1048576,
-        "sha256": "22afee2ae1763260620352899d37a99b9626af422bb12e1d174819c42f480527"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-010.b64",
-        "order": 10,
-        "size": 1048576,
-        "sha256": "0281ce6eeaaf4d633a09ee7be9902dd2784e519adec32bbffe841404c9676a21"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-011.b64",
-        "order": 11,
-        "size": 1048576,
-        "sha256": "d9c45065bf8c567dde29ab39a6f15431c2a75961146eb8d106dc33814dcfc4b5"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-012.b64",
-        "order": 12,
-        "size": 1048576,
-        "sha256": "da98a5fcf2977aed0f59f0e767cab367e3f7ed96134ca48581ede26f0b6f2338"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-013.b64",
-        "order": 13,
-        "size": 1048576,
-        "sha256": "190c9d80a953dec462f0410107d7d4dc5bfd9079f8a23856a04f4e11fabd38e7"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-014.b64",
-        "order": 14,
-        "size": 1048576,
-        "sha256": "121d71f846d8abf801867d263461ea4a0b9afa1f0847e1e3578d7c6268d39e2e"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-015.b64",
-        "order": 15,
-        "size": 1048576,
-        "sha256": "2d7c7e51bf3886872db0ca402968759629734e2757baa27cde10d48b0d7ac348"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-016.b64",
-        "order": 16,
-        "size": 1048576,
-        "sha256": "9e11208f2af92537e025e2f6b207077caf180db23ea3de52866bf545f8bb66a2"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-017.b64",
-        "order": 17,
-        "size": 1048576,
-        "sha256": "988499f4255c6bcba41fcfac6256cc21eb7a9ea3e03d41263b206565853ca3dc"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-018.b64",
-        "order": 18,
-        "size": 1048576,
-        "sha256": "f1a70fd7e5ad563ea20f2215eb77536424b0adec83eb5712156a1d66003b93a9"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-019.b64",
-        "order": 19,
-        "size": 1048576,
-        "sha256": "c1c0fd79b3cc8b0e5206ef0e6b991b4bacc061720728ecdda41c5f294f72acd7"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-020.b64",
-        "order": 20,
-        "size": 1048576,
-        "sha256": "58954b63f557969acdeb6c6f5c9d7b28bbacf2be031c423f8b6c07e65ec65edf"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-021.b64",
-        "order": 21,
-        "size": 1048576,
-        "sha256": "64c1e54deefc2a5c73886060008c4725af8fd9a1ce44c1a00c0908c9c8568a10"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-022.b64",
-        "order": 22,
-        "size": 1048576,
-        "sha256": "ffaae5b6c394dab7ef1ea470b8bb7cf24c20d5e44ca6412781477d67030fe650"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-023.b64",
-        "order": 23,
-        "size": 1048576,
-        "sha256": "83825420f2cc441abe57693d32e8fea4339629de74e116316ae43cd694e81c17"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-024.b64",
-        "order": 24,
-        "size": 1048576,
-        "sha256": "e4aebe3a62976ef962ad41b7a47c02a27bc6c6b38593dbcf22daa079bef57ae5"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-025.b64",
-        "order": 25,
-        "size": 1048576,
-        "sha256": "5c61507bbc04ca7e84b5adf684bc2e860cf52aab37f711d2789f534bc67b7c55"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-026.b64",
-        "order": 26,
-        "size": 1048576,
-        "sha256": "c594a01d9d94ec0e68e70298d086b526cc041446bbae4411523a0a8482877ffe"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-027.b64",
-        "order": 27,
-        "size": 1048576,
-        "sha256": "07a3a3593f75cd0384a9e208aaf1aaf1b89fd298f87e68da0dcc4a9d4843e9f1"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-028.b64",
-        "order": 28,
-        "size": 1048576,
-        "sha256": "59fb2d4009496df78e665c00f9ce2b850c8aebee9ea779f7c54a832ed7d51c6d"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-029.b64",
-        "order": 29,
-        "size": 1048576,
-        "sha256": "4dc2549a5fac1e6913527128af0f159844fe5a415d70f6cd080ebe3f0d58ed91"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-030.b64",
-        "order": 30,
-        "size": 1048576,
-        "sha256": "63a2a2633912ff99d2dafbd4e104c00f242a7e149ff797f0fb85d8b1fc9e8102"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-031.b64",
-        "order": 31,
-        "size": 1048576,
-        "sha256": "487309d1b9f296791c309a0c5abb856baa9a5c4faa5894bebf0811340cdd83e0"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-032.b64",
-        "order": 32,
-        "size": 1048576,
-        "sha256": "788a8109a1ea270c4051efa3bed13f0d530de87a3572311ef26203e8e9483117"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-033.b64",
-        "order": 33,
-        "size": 1048576,
-        "sha256": "398ec9537add9ffc0596361fb5308e01f80d3459156b77be26424459f593f1ea"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-034.b64",
-        "order": 34,
-        "size": 1048576,
-        "sha256": "dc0e3e3a04f283e2d4d9b4b649c2083bf9b55ea58c4163d21ffcd50194f9b6f9"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-035.b64",
-        "order": 35,
-        "size": 1048576,
-        "sha256": "4a38dfe3224ceeb4dfce64ecd27fb797e1342b120853a693c381f651f839ec8a"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-036.b64",
-        "order": 36,
-        "size": 1048576,
-        "sha256": "dbb07987694e886005affa3479e39f74915172e389694202ea5c6e14b5b65848"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-037.b64",
-        "order": 37,
-        "size": 1048576,
-        "sha256": "9c7f5081242651e5b81ee5d3fb8c36a033192d413fe09adee9858335d8e49ca4"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-038.b64",
-        "order": 38,
-        "size": 1048576,
-        "sha256": "f0a05452df9945cb399d206d2ce71813e62c59cca6cbe766d8c19a0e3fb3b58e"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-039.b64",
-        "order": 39,
-        "size": 1048576,
-        "sha256": "54b58b12a882ab36edafa7e0cd6806a1c202932ede28f48cfafc27a422573fa5"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-040.b64",
-        "order": 40,
-        "size": 1048576,
-        "sha256": "4f913ae8dcde3c9066482c3e23f9e205a551d212493c3ad4c2889b2548e6237d"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-041.b64",
-        "order": 41,
-        "size": 1048576,
-        "sha256": "9eb8af31843f59e7bb66d72fee7faad7149e3010ecc7384c29c3e26a634becc7"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-042.b64",
-        "order": 42,
-        "size": 1048576,
-        "sha256": "ff3f12a6ffd6b7b2bf0b4873f0b14c7f42b452d2ff5cd8a970186029e4e3da50"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-043.b64",
-        "order": 43,
-        "size": 1048576,
-        "sha256": "65c68eaa97cae653131d4328f4d7a1a236636c740815120e2146752436f70a3e"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-044.b64",
-        "order": 44,
-        "size": 1048576,
-        "sha256": "958fc148497d7ea678e570bb2b5addddf308384cec8fe3a8c2fea7fb7bfc476c"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-045.b64",
-        "order": 45,
-        "size": 1048576,
-        "sha256": "566bb0f71f9fd8a9870b075a953e66a8747f9d299d8f1a29381fa81c6d730a6d"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-046.b64",
-        "order": 46,
-        "size": 1048576,
-        "sha256": "081fe73f0011924916a6436ba6c2c37f78bd0582451707159d3de57939395e3d"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-047.b64",
-        "order": 47,
-        "size": 1048576,
-        "sha256": "5fe2cb7b18a5ddb484b92b5ca60695ca9623fcf11dd0e95bd6e614a0dce248ef"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-048.b64",
-        "order": 48,
-        "size": 1048576,
-        "sha256": "ca9d11b892d88eb74307aeeeb88221c5d4db247a88dc63df90e603166dfef0fe"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-049.b64",
-        "order": 49,
-        "size": 1048576,
-        "sha256": "92fe5807e39d6218fac1eb480cf20fd1633811ac0a11116d2c77ca2458ed1983"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-050.b64",
-        "order": 50,
-        "size": 1048576,
-        "sha256": "cda207cbb4ddfc6541cfb000962b1bc6e17378e117910190cbdb7f3b396bec19"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-051.b64",
-        "order": 51,
-        "size": 1048576,
-        "sha256": "ab4290df9840c1ff9f12004b6ffda17d08180abb4098e1cc3ab719e549a59f66"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-052.b64",
-        "order": 52,
-        "size": 1048576,
-        "sha256": "50a978290b7284daf2eaf16e5f03f8dbb18924a46dc2b6cb3382625806b62552"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-053.b64",
-        "order": 53,
-        "size": 1048576,
-        "sha256": "6603cdf586d2288267b427818a11977265c761bc243cf413d8305c654192aa5d"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-054.b64",
-        "order": 54,
-        "size": 1048576,
-        "sha256": "f4f37c02ce54f854e12d1c6fb74356cb6c02277ef49b19b020a410f4a16c23cc"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-055.b64",
-        "order": 55,
-        "size": 1048576,
-        "sha256": "427b1c24ba0cc7e196dc34c956f0b8f85a3846324edc60a1a7da68930387fdd9"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-056.b64",
-        "order": 56,
-        "size": 1048576,
-        "sha256": "abe994d54933032428e34b5161fc7dbc097b80dd24ad27162896e1b6a41ef85c"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-057.b64",
-        "order": 57,
-        "size": 1048576,
-        "sha256": "22901c1f1dc6a1241838c8c95b7585993bd189a20ba447694220458b19f86103"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-058.b64",
-        "order": 58,
-        "size": 1048576,
-        "sha256": "cfc20a713ab6ab658edea857b19bb1a700cddfd8d6025342ca0ddf313f39c0a8"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-059.b64",
-        "order": 59,
-        "size": 1048576,
-        "sha256": "463b61e17ca7bb611536634d390fd1c8206c157a4a8cc079f4e47d2396835055"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-060.b64",
-        "order": 60,
-        "size": 1048576,
-        "sha256": "422c1135b6a26fddcce7a2a4edc96f333b5fd94025607f51ffc86ddf13c9d9a2"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-061.b64",
-        "order": 61,
-        "size": 1048576,
-        "sha256": "fdb4e090f26205210cc24b100d243010a5d36e7cbec22df31ee0d27708cdc0be"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-062.b64",
-        "order": 62,
-        "size": 1048576,
-        "sha256": "fa369c6804ed005b120a32b08025d91c2437387322da1d4b6c9adabfde520678"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-063.b64",
-        "order": 63,
-        "size": 1048576,
-        "sha256": "bfeed5f3790404a95ec4dbb7e11a800ae4ad3fbdadeef8318b4ce90f95cca4f8"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-064.b64",
-        "order": 64,
-        "size": 1048576,
-        "sha256": "512a45570ece11b3308872b8ee37b6fc9afa4c655cc3c3f80a5163ce193cdd82"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-065.b64",
-        "order": 65,
-        "size": 1048576,
-        "sha256": "c3c714e1b03a0f321ad0091e4506bf38a05f40634445cc91499cfd20f8075113"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-066.b64",
-        "order": 66,
-        "size": 1048576,
-        "sha256": "9c5032529cdeca78233cc682dd565bec32f501634492c706c58c5973fb394aba"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-067.b64",
-        "order": 67,
-        "size": 1048576,
-        "sha256": "39d9270d98105e426400defed20f362043582be5e7fb377c790f08b68ddc70c2"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-068.b64",
-        "order": 68,
-        "size": 1048576,
-        "sha256": "888a01a4295b4204575a16f50b6bffef22c4d87a91ba1beccd87748eb215306b"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-069.b64",
-        "order": 69,
-        "size": 1048576,
-        "sha256": "ebe11fb20e612a9653924a4d82bf48ad2da35f09e12081157d16c76c92276ae6"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-070.b64",
-        "order": 70,
-        "size": 1048576,
-        "sha256": "0547147c321bf4a46dbf4f2b18c6eb1db21e7307431202c183a1904db1bf9128"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-071.b64",
-        "order": 71,
-        "size": 1048576,
-        "sha256": "cd161a7bb1b0775a927d1804aec8dc9917bbbe4a77f827d369c8b256bc964ba9"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-072.b64",
-        "order": 72,
-        "size": 1048576,
-        "sha256": "b39464e69fbe8b447391f6c15e63a8fbb140ef8fda98c17c7133ace7990fa415"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-073.b64",
-        "order": 73,
-        "size": 1048576,
-        "sha256": "1d40bb6cf4753f0050a8e07667b2e82676f753d1558b37ba1488886cfc9b86ab"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-074.b64",
-        "order": 74,
-        "size": 1048576,
-        "sha256": "592212bfc1af86262d12c0217c8fab25ab360c3db9519174577556b6cb956e8c"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-075.b64",
-        "order": 75,
-        "size": 1048576,
-        "sha256": "a18ff5ba0cfc8b39ca5c4157eef66655663c0f3a0f09194a59e942999df248bb"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-076.b64",
-        "order": 76,
-        "size": 1048576,
-        "sha256": "6c1e3adf2f340763634e22fbabb7c8276764e803735227bc7805b4a994b8df28"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-077.b64",
-        "order": 77,
-        "size": 1048576,
-        "sha256": "d9434b85ef569e71ab24df348571cdf70de1eb143bbf8779a1d16cdc6ed3a9ad"
-      },
-      {
-        "name": "Pomodoro-Japao-0.5.4-Setup.exe.part-078.b64",
-        "order": 78,
-        "size": 199708,
-        "sha256": "b9da93ec8a627e2d9e8a67493f92d9e2dc2521432ccaf633bf74df9702e0eac8"
+        "size": 1012507,
+        "sha256": "4a1ca4af6607e655e9ab59e8a12460872faa69533b60573a514efa8e0893587b"
       }
     ]
   },
-  "notes": "Updater com progresso visível e setup que instala sozinho."
+  "notes": "Porte para Rust/Tauri sem perder nada: mesma jornada, mesmo progresso, bem menos RAM que o Electron. Hover dos botões sem estalo, locutora com menos reverb e cauda suave, texto da tela não selecionável, volume da voz separado dos efeitos e a estação entrando pelo cenário quando a sessão termina ou para, como se o trem já fosse parar ali."
 }
