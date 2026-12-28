@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "app": "pomodoro-japao",
+  "version": "0.5.1",
+  "tag": "v0.5.1",
+  "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
+  "generatedAt": "2026-12-28T04:23:36.905751Z",
+  "asset": {
+    "name": "Pomodoro-Japao-0.5.1-win.zip",
+    "size": 104546816,
+    "sha256": "640bcac11d386738d00468739a6a2ecd36ec32ee193cce24d84790c4f158abb2",
+    "downloadUrl": "https://github.com/kiritokoseki-sketch/pomodoro-japao-updates/releases/download/v0.5.1/Pomodoro-Japao-0.5.1-win.zip"
+  },
+  "notes": "Cartões-postais colecionáveis 1600x1000 por cidade; updater com repositório padrão e conferência de SHA-256."
+}
