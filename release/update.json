@@ -1,616 +1,627 @@
 {
   "schema": 2,
   "app": "pomodoro-japao",
-  "version": "0.5.2",
-  "tag": "v0.5.2",
+  "version": "0.5.3",
+  "tag": "v0.5.3",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-28T04:30:37Z",
+  "generatedAt": "2026-12-28T05:04:15Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.5.2-win.zip",
-    "size": 104204210,
-    "sha256": "3eb2f0d8ac09b70b0c37842f163d06611aeeb8880053d07d3494bd11f17276f7",
+    "name": "Pomodoro-Japao-0.5.3-win.zip",
+    "size": 106269498,
+    "sha256": "348a45ccfa0bfc3514ac4f9a6dca42629f30fd02dbeca67d3faf6ea5960205fa",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-001.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "816ab0071876379908e8159a71d6cb0043574268e7041db313fd181b285d5be0"
+        "sha256": "0fec4f2eaf8f16cb17dc4d1d7a8952c762739668de512dd88fff2bdebae62f14"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-002.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "e1c1e6d55a063c9693a0655ddc56b90ae933537c6f9307014582b9de3e9fa577"
+        "sha256": "4b19475d6f59c69eb55624eccb2c72cea19d4b855e3ec2e7856fd13164628af2"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-003.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "15b74d4951559f44e451d4deeb8df80dceaab0daa5abca2be6664acb589e4f6c"
+        "sha256": "ab4d97599710bb80b7558d725ed6316078e4bd752fd66da6b12a7190819a84c4"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-004.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "029513f6fc75a0cc852965dc6ed6485c77abd7123d11485c1e806d5e10693bc5"
+        "sha256": "6046f7a2642046f4c6e854a88fb8c23fd342cf296eb1272e7eba940478760eaf"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-005.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "4c4ac2a153a35a352be14b2d36a1e6e7a94cad32c0966432544ca677c9ca8a2c"
+        "sha256": "7041a06b27c4f24b704804aca85c7d5dbd7378129955663c61996933bcaa8549"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-006.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "51a49bd81cf5dae3239ea81e8df5e7241e5dd3dc4d6b2f9e856fe05e7beadf73"
+        "sha256": "3cb6a3ca067d8b68733c775fda178ecbf0c2399ab3a1679fa1baca74594b4013"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-007.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "ac3fe95f905c8b15a4c62432b0cc65b1371fe4e5d2adafdf24e54b46e7c454af"
+        "sha256": "4611978bfb3f57bb4ca4f66089a54570419220d5feae64d1d823e29276a39e8a"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-008.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-008.b64",
         "order": 8,
         "size": 1048576,
-        "sha256": "4caa8881bc1abe2e81ff72d2374c588bc1f1ab602883e06fd6525a859bca287c"
+        "sha256": "b5cd58650c74604ab07a032c5603b5a572a7120f1e8dff64f338c1fb997d8fae"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-009.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-009.b64",
         "order": 9,
         "size": 1048576,
-        "sha256": "5aa92477be678c504069289b7302c3a0ff8dacf692b3634debb4cc7aff083ce1"
+        "sha256": "b6ed909478e9b96ed7f39a1e1f9ab76ffec90bbed3dc96e9f428d41e97012dce"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-010.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-010.b64",
         "order": 10,
         "size": 1048576,
-        "sha256": "aca6a4fe644e440963bc0ee83fd37622c2243c788af40fed411cd0b6abcc40b7"
+        "sha256": "1a472628839133251eb9e0bd593da13fe4ea34fbc0ccf3412b72e331eea70015"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-011.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-011.b64",
         "order": 11,
         "size": 1048576,
-        "sha256": "b158b350d1d6d8d0f24d8f0c0b147cbe9decfe608cc82aac2177aa931658aed9"
+        "sha256": "1180f8526ecec739ef85c0e6fa60849db105e0a041fdc7774b31f01b13ad9d0d"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-012.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-012.b64",
         "order": 12,
         "size": 1048576,
-        "sha256": "2141250bd1e407ed98313eecaf2b3bd4b81976dba908c2c2bb2d4bf23cd0f2ee"
+        "sha256": "c39d5feb3684571c8b9d01f48a014b2ba0396e41834459946002baeb823b7bb9"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-013.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-013.b64",
         "order": 13,
         "size": 1048576,
-        "sha256": "87ef2b9fa50acd4a5f6e719b908979fe30f93042f1d31b28f14d928326fdab16"
+        "sha256": "b207f3c328965e927dc6d88fdad1a8754e3896a2114ce35d547f9b471f059567"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-014.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-014.b64",
         "order": 14,
         "size": 1048576,
-        "sha256": "181ad649e4cb0ecfb3863f131200fa9148637c0e7d0f16c8915c794c08433ecd"
+        "sha256": "672c31e6179ae030b610dec874e7e9e203be4379f2b6973362b4f96e44faea2f"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-015.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-015.b64",
         "order": 15,
         "size": 1048576,
-        "sha256": "1a203109d94f3d5e35a521c802b4b81243af38d4273c281c14ad304b79870b3d"
+        "sha256": "74f88cef9ecda9c2230a84ea87cfbb5243187d1effca068314be1f43eaa1f409"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-016.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-016.b64",
         "order": 16,
         "size": 1048576,
-        "sha256": "2ca8e99127a426b367dea592823d23e0ddda8f64c21d742fada6308d709aed54"
+        "sha256": "a228e521dcb064d048ac86dcb0c1bb26b98f9a73e0ead20f8d9cf9cc87092d3d"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-017.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-017.b64",
         "order": 17,
         "size": 1048576,
-        "sha256": "a31e6d6e16144b4951fd1037ba68668b4c85f3b15f69db157e512fbcc80a570b"
+        "sha256": "9dd7c2755434cfa24f1107f14dc03053a8c11fb78e64c1809a518c2326aad637"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-018.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-018.b64",
         "order": 18,
         "size": 1048576,
-        "sha256": "a36c83ff44fd98b0e12dfca52f1b5a5519baf79f2b2d9252f97c7af06aa0e3a2"
+        "sha256": "0af09f900dcf9b02ca73d85deec79ce43f9ec2e0c15443333710227cccc567c6"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-019.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-019.b64",
         "order": 19,
         "size": 1048576,
-        "sha256": "bd9a4e061ac76cad9de1bc7447d7674ba935f87401dc3da79af752b5b74eab83"
+        "sha256": "006bfa9112001d570dc0cf02cb74a5fb67512beb5fcce7145241d41887be7f51"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-020.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-020.b64",
         "order": 20,
         "size": 1048576,
-        "sha256": "a91914a44bc6157942f4e763b2c61fd010ad990f3148f02d98ae7a5a2f9f3c2c"
+        "sha256": "5a925426f52154a58f07b536f7fad1cff5f86639b74d889fa64847393bde6696"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-021.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-021.b64",
         "order": 21,
         "size": 1048576,
-        "sha256": "be46d169482eb0d864b942ced6e81babf6d461f8fd2d50511eb67f91ca64cb50"
+        "sha256": "25d4c0cbcb643231b9897540a2e6bf98cac0e1fd59785e4887996dfb6a9365c1"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-022.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-022.b64",
         "order": 22,
         "size": 1048576,
-        "sha256": "9deed0d4ebf9d1fb240542aee0de3ea33387eb99f8596b15ff601fb8e1b7bd60"
+        "sha256": "7c8ec434f57732caab73bb429e462c96f5ff7ca2a7a472343868b3bbf8ec2f40"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-023.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-023.b64",
         "order": 23,
         "size": 1048576,
-        "sha256": "f3bc1daaedaccefa6c27e1ce576cbef5f69412b2adfadc1d8a8cd1b147cb81a1"
+        "sha256": "ba560786a07f05592ea0ffdf30ddfa0234af235c9767bc3af4fe03bdf014d5cb"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-024.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-024.b64",
         "order": 24,
         "size": 1048576,
-        "sha256": "1f761ba24addedd8a11aa7da330b37c1f40d1d8faf7460e1ae036f868db9987b"
+        "sha256": "754b88affd7f784efb9f26b1b4aafbb47e905cca6ae90aab6c706b8a3c90393f"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-025.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-025.b64",
         "order": 25,
         "size": 1048576,
-        "sha256": "cf0c437d3c231a2bbac6ae3c6aaec97052c0bc75b4d6a028bcf1f29c008c6f7c"
+        "sha256": "661bd8aa388bbd75e52ef5529b82cb14068a789001cff312ef1fce5bbcb4efd8"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-026.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-026.b64",
         "order": 26,
         "size": 1048576,
-        "sha256": "23d81201f6ce4ca5ea86f42ebfd13c65cca03f4bc275f3f5a1fa358dc3498c41"
+        "sha256": "7f235e6a04df81a71a30a458a82aa03a8ac3a7bc7a559d1666f8f784d31544d4"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-027.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-027.b64",
         "order": 27,
         "size": 1048576,
-        "sha256": "cc5a1c3dea112e6f03a3fff68b1ce09e95d25be5d95e079baa2b6c68c643e9e0"
+        "sha256": "2d347e0a82e5de904aa3e9a820a51b33e0a24cc9426a5213a45a203a50528ba9"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-028.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-028.b64",
         "order": 28,
         "size": 1048576,
-        "sha256": "22d45c46b901475139d1583a689f7d8b5302adc7c8513850f95457ee7c503cf7"
+        "sha256": "9fd91659daa634259f88f191f3fa0bc7d113c2f449708d34df3a1d17033450a0"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-029.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-029.b64",
         "order": 29,
         "size": 1048576,
-        "sha256": "49a096646d50cf533de01727199d3ab27080150e50c3167779bfce7a31d3c2c4"
+        "sha256": "79caedd3eff0c7035b213f95c630d1865462a628a80bdc69c6a011edd061804d"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-030.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-030.b64",
         "order": 30,
         "size": 1048576,
-        "sha256": "5d6162fe95c73ded83584ff0ec934951ea901dfa729a3e8080a1c3edf7c0de44"
+        "sha256": "4cf9c0adc5dfdfd8a432eb60566b65d30df021fcd3c0e280cb349d25d09a7629"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-031.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-031.b64",
         "order": 31,
         "size": 1048576,
-        "sha256": "84b96add8c41ca34bce07fb047a6062dfd9ea2e44a4d2c2237747b9b36000e22"
+        "sha256": "ea171a635b9b108ecad18f3df562e8e2eaab5f3a7172777204968c5399a00917"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-032.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-032.b64",
         "order": 32,
         "size": 1048576,
-        "sha256": "03933b0606df1ac0c5a537476eb61eadabbcfe147537261d4d18d8c9bebaac12"
+        "sha256": "0ff135ab9528a222a8ffe55684d4b09b8d6cc8e873663b6b0f513c55a5e2e2c5"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-033.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-033.b64",
         "order": 33,
         "size": 1048576,
-        "sha256": "1baad03785e429b6b21aaf86f2c25ca8c7fb56298f64e166115f8453024c93e2"
+        "sha256": "3288efaa16b31d74ba7559054c56d85713de1f7d8b3c13bb7d2b4a6834cc74b2"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-034.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-034.b64",
         "order": 34,
         "size": 1048576,
-        "sha256": "fcdc48b63cd4ae7eb7e2a3ce7efc426617ebbab3e6eca690551330f7799bfce1"
+        "sha256": "1251a490fa1b6e57d2115e508b1e92aa218bcf19ada5641d49cf954969fe2ffc"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-035.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-035.b64",
         "order": 35,
         "size": 1048576,
-        "sha256": "116de4b0aceaf44fd99ce4faa4fd7bdab53b679aefad1ef35494b3312709d5b3"
+        "sha256": "2261dd756f25e0044f4e88d726f17756bbe30dc4e10ac99024c05a539ceebaf8"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-036.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-036.b64",
         "order": 36,
         "size": 1048576,
-        "sha256": "046f2f1b7bc07c8d307a179abc91d69a992c98162c4f2752357670e76f405aec"
+        "sha256": "68e124e2d6ebc345dabb5f91983b3bc7b86f0341b897e9d58a2edb6fa0698a5f"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-037.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-037.b64",
         "order": 37,
         "size": 1048576,
-        "sha256": "be41a7ec0270caffb5f9c0a8c7e57e59eff2d038a7bbb743ac0a0f9a45081cda"
+        "sha256": "18207c229cd9c2bd9f8a6c91646861b46c035633e29116d1dde6a34533c4a260"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-038.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-038.b64",
         "order": 38,
         "size": 1048576,
-        "sha256": "9a465c86f6a3a4ea7bc591a63960208e9f1c79eef28fa444785c9a93890a30dd"
+        "sha256": "ad8359a477c9e02b19570dfe84b3a792a07f0478dac2875c067c6b88253545d4"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-039.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-039.b64",
         "order": 39,
         "size": 1048576,
-        "sha256": "96740239d17b477c553e41a57b8ee04de44341e3acf448f423a42c8143e8dfac"
+        "sha256": "a07776b983a91e632fadf6341727571db37fbbb839e96de7531e83770855c281"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-040.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-040.b64",
         "order": 40,
         "size": 1048576,
-        "sha256": "d224fea85913cea6bb10053754c935a31161a308780d8f19a0cb8f01daa4cabb"
+        "sha256": "f5526cd9f530cce8aadb2abae6ad3586768bf4a17de0a560f975fe50bfb58d28"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-041.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-041.b64",
         "order": 41,
         "size": 1048576,
-        "sha256": "1e17639d3f320ac6e6b06f4d542d1ac2f05e54f9ddbc2ade9ad7f67687714d61"
+        "sha256": "b75c782fdbfabad9796df4ab9233b96136198d99d8ba2b608c2b9fe7ee834deb"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-042.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-042.b64",
         "order": 42,
         "size": 1048576,
-        "sha256": "1841a7ced322352ff82e2e30ea836a4985da1b50cad928df93869b26c71745e1"
+        "sha256": "36c3a25137b4d1f742aaa0dd6c0e1a05353be4d84a430a41ef93c514906ee1d4"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-043.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-043.b64",
         "order": 43,
         "size": 1048576,
-        "sha256": "148f543ce31ae26c8a92f8357e7aa2faf33cde0a7a7499599987cdc36e8e02f5"
+        "sha256": "2d8cbffb8d21290e8c8dd098f0adb44c0e91be3e49982c3a095fb1a07c8577a0"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-044.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-044.b64",
         "order": 44,
         "size": 1048576,
-        "sha256": "c3b224164082805febed2768864c028f677f75a36a8b1774f11da3faa0925315"
+        "sha256": "3ddc4b704566e166789d2784bf66e222c71c6f24ca3f2c00df3ca75e94b2f410"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-045.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-045.b64",
         "order": 45,
         "size": 1048576,
-        "sha256": "488c3f17493584e0848dddccfdf4aac0bda748dbaec30c95cba1e6d2f85b28bd"
+        "sha256": "dfb3b30fe0b4855ee514830698a90608120828f6b9d6f545a3ccab201047cc84"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-046.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-046.b64",
         "order": 46,
         "size": 1048576,
-        "sha256": "4a9b2a8ec29b94b9410a30c00fd8d998c2616c62f2011b29420cd3b38e47e5a2"
+        "sha256": "bd7c2266455b9afb7c6996754043668eee979f4d479afb6c233a893aeb787d5d"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-047.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-047.b64",
         "order": 47,
         "size": 1048576,
-        "sha256": "03bd4ed938e11472531896c2af79f6c424929bf4f038c68e88ae62ab8be57217"
+        "sha256": "9f7a5aecd68187dc3ef1e5a7072dfb8a37ca8a0895f6c25fae493337ede86141"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-048.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-048.b64",
         "order": 48,
         "size": 1048576,
-        "sha256": "f5e2bd260ba8b7d7a0251178a0acf2a9388bb527c3a338bb2d84e3217cd31716"
+        "sha256": "782e3a824d998bf6fbd9b01f87b4ce27a9f48e5a66dfd1ffc18c09dcca3b428e"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-049.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-049.b64",
         "order": 49,
         "size": 1048576,
-        "sha256": "63c5651d3d5b62471b82ad698dd4e88d82d3fc218e274ca7f48ef598a2fa8586"
+        "sha256": "93193ec98bafd5f352fe0ad911a03c6f8e815a64f1f683b476f51f34134deae0"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-050.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-050.b64",
         "order": 50,
         "size": 1048576,
-        "sha256": "f79c7ca5caf79c3a885a4b1b77541ec7769229a5043887d8246c81e87deaf68d"
+        "sha256": "ebe9cbbb8b5774c2efebaf2747e3500a538baeb13a46a8a67a0baf74a4517b6f"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-051.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-051.b64",
         "order": 51,
         "size": 1048576,
-        "sha256": "ff7e6e4718ed5aacb81bfbc8ceb7b430d410ab3c6342361a8a46e3f410c43c88"
+        "sha256": "08a3de7766b50991986b83f0c4d12eafea7bdaf010e3d57848a074c3ee98f286"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-052.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-052.b64",
         "order": 52,
         "size": 1048576,
-        "sha256": "48b3549fdc89cbc9205add49711f87a4975e13f2060acf300845e5ca68de0ab7"
+        "sha256": "5c6a2aa4dad7c28ce4d308ef82d105a2b384723d057525ab6ea032c1fa665069"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-053.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-053.b64",
         "order": 53,
         "size": 1048576,
-        "sha256": "21bec70c5e392a58daa209c83e23b35e2313bf8b531e8ebd505184bbb5f3f612"
+        "sha256": "56cbfdc127e34762409d12c2c844647c5b56b610ba8515a69bb2cbb07db3b948"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-054.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-054.b64",
         "order": 54,
         "size": 1048576,
-        "sha256": "50a3ccb74e48bff2843a97f16a199fbbf17eee288013eefe34f6442bca20ec4f"
+        "sha256": "d95a84588e81711a722c72137ba2cca575b7adbce6398a40b2fe6c33c314a33b"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-055.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-055.b64",
         "order": 55,
         "size": 1048576,
-        "sha256": "5d218fbb43974153aaf647781d4859421e6b94e22bd1616bf78d493e58d3114c"
+        "sha256": "1583ff7203ebc2b54e469b40d6481d479e06c184d55fac77c73d2e0dac67e654"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-056.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-056.b64",
         "order": 56,
         "size": 1048576,
-        "sha256": "63ae74a1f39dd753028e4aa618741981f00ba56a80887d6ba527208102824271"
+        "sha256": "a51d659b4cdfe3d524d0bda3d8665deac612f3e8315da88aeaeff9a8ef7f8482"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-057.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-057.b64",
         "order": 57,
         "size": 1048576,
-        "sha256": "6b31a4af8aaba32c9011fcad2fd449131059fc74de2c0c402d9972664d2c9466"
+        "sha256": "ea3537992eaf08b9c1dd434b99ee47ab5b94a66c211314a197ea730b6aeecfd1"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-058.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-058.b64",
         "order": 58,
         "size": 1048576,
-        "sha256": "fb5ac659f3fd010fdc6ad78623af40a627cb03feb636371a725c3a9538690ee4"
+        "sha256": "8950870e64575497624cdbef639a375f4bd94a71b2cf81c796d51ab05d97b1a9"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-059.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-059.b64",
         "order": 59,
         "size": 1048576,
-        "sha256": "957b60fc02be12c16b51eb215de43829cca318f625e18444e1b6b6f960321230"
+        "sha256": "e3b8253708eb36cfff1b8ddb3d3d75a5a1f36a0a3508640113c5e85fb34fdbc8"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-060.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-060.b64",
         "order": 60,
         "size": 1048576,
-        "sha256": "41fd421f41fcdb52da36a2aab440990373668a2e74f3c8d3fb3acf3d4793e795"
+        "sha256": "c709a30b2360421f31e86c57fdcef6b5b74fde074be48311185bc221388c9881"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-061.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-061.b64",
         "order": 61,
         "size": 1048576,
-        "sha256": "d4e78a02558c649667381a82ed162adfef5b8f3fcd49353a59fc23a5e33c1015"
+        "sha256": "990a187325820d2fd4f9df507ef49215aac1fa7acff78a6a068b2ce540da7ba6"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-062.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-062.b64",
         "order": 62,
         "size": 1048576,
-        "sha256": "35db20bca849ce11f73548c25e4dfdc664b569b6a282ff856b4614c27b40b575"
+        "sha256": "d840287868328802596d1e989ae0fe4228f5b7a9cbeeaf203a0976ea756ac626"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-063.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-063.b64",
         "order": 63,
         "size": 1048576,
-        "sha256": "e8cc13f4d38f20bfc7e66186a663f5f66a3aaacd7128fba18f6a7f640312a1d4"
+        "sha256": "6dac70b1f793dd6b1dc1e179f5aa9a1b0a56d1e260ea6865f9edd139f97326ec"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-064.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-064.b64",
         "order": 64,
         "size": 1048576,
-        "sha256": "c12d071ab99db8302bc9ce1d87253fb74ff79611ce65671c3027700d54948fa5"
+        "sha256": "85e8f9636553ab73874ffe59c16ef29fe931475b8a460a9375b4e9ed3cb42562"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-065.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-065.b64",
         "order": 65,
         "size": 1048576,
-        "sha256": "d40bf3e03d8b9a06558b607326576882cf9d2047415f137e02768e78cd74ad4d"
+        "sha256": "3048b6787ba9927bea9e0d04d31634bca9515db55d2e7726314ec2b3e3502036"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-066.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-066.b64",
         "order": 66,
         "size": 1048576,
-        "sha256": "ae0135a541eb6f5de6c1475957af72142033f9c40dfdaba72b60f57f8f2be61f"
+        "sha256": "b75fbdfadbc7a8c4a9d8c496c0ab2a82fee16ef66cfcd565ed3ab944f246a3bc"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-067.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-067.b64",
         "order": 67,
         "size": 1048576,
-        "sha256": "9da8514f964a505e91c0308bf27b7fb2f64495683ee8340428965073b5055b1e"
+        "sha256": "412cf169560d7f334ea4385f5f4b691c72a1e6bc66a7016dd485022c9f8baf74"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-068.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-068.b64",
         "order": 68,
         "size": 1048576,
-        "sha256": "e78b590e4f3c56a9217fee319467d8e4fbeef6ccf46bc1aa45a5305b3ffa912c"
+        "sha256": "66a62e9281dc22caf1198f4456fffff20db404b32f8d1b39ca935af3f61637f1"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-069.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-069.b64",
         "order": 69,
         "size": 1048576,
-        "sha256": "3d90f071e9db79d829ddb28765b6c83a671c0cfab657157c7da2b14e90870fd8"
+        "sha256": "48e3a12b9297d5153be7969b24f6542a1e98875b6f35f1915a6174a8f6a8ddb8"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-070.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-070.b64",
         "order": 70,
         "size": 1048576,
-        "sha256": "3252427e44290e8140c3412e6d089737d1f73a9f385b1ba584c4139268bf0065"
+        "sha256": "871d6232a274fd4c26ec27ef1c19e80749caba83463a1372176022ed4d56401f"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-071.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-071.b64",
         "order": 71,
         "size": 1048576,
-        "sha256": "d2e3bca2b0bafaa8e40bb8805e4dd53f02301191b50b30abd59d03355d71fa5f"
+        "sha256": "fc367c6c425a86f93563386d59909a85f3b5851e9cdbc0876b1f8a1e62879b9e"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-072.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-072.b64",
         "order": 72,
         "size": 1048576,
-        "sha256": "e6029ce6d9ee5bdf29b984775d7587a5894a46e61f8658723088b09f8e205291"
+        "sha256": "596a345b3428ba71dca0b19c04d1a63bd0ef1740e5cfd6910e7ca3ad684fa94b"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-073.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-073.b64",
         "order": 73,
         "size": 1048576,
-        "sha256": "61603d7e4f742977e9f75204a52ccb43e77b5b4edc980836d446c58e0f9d2b85"
+        "sha256": "09e6a9e9c0f89d5fcdb3bd594486761e5ca2f0f5476906f76aa1b01d86bbd0da"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-074.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-074.b64",
         "order": 74,
         "size": 1048576,
-        "sha256": "73e4e306c449306bf4c4e79c50626f93c94d823cb02c73d89467b0f14f8251f6"
+        "sha256": "13241fb954912fdca5f69e245ded3e501775d0b699639e6b7ad3fd63e86578ab"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-075.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-075.b64",
         "order": 75,
         "size": 1048576,
-        "sha256": "9dae4f0f761aa9e36b2467136254c9c6d3736eac1f4f1a3abb05946fda404a1c"
+        "sha256": "8c01a80aae615047c2e435faf95773d04d241910252d778ba2aacb329c458bc5"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-076.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-076.b64",
         "order": 76,
         "size": 1048576,
-        "sha256": "9400c5e349121562e69753cf494424c6278092d56755467ee2f89c26d4435997"
+        "sha256": "1d396c38365c655c541759724072e29880870e3ba4cdff5ffe4a50d27f7b8eac"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-077.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-077.b64",
         "order": 77,
         "size": 1048576,
-        "sha256": "ce648d2a4627bdc3ffacbf2e0deae3ae17316244f94d6f67a527983c39cf8af8"
+        "sha256": "5abbbd13e0e2e9715d16534cdbbd2178134b52d5287959410d1d6bbc729a4f72"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-078.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-078.b64",
         "order": 78,
         "size": 1048576,
-        "sha256": "41978e99a5b6bd1884093b98de984228f0208360bbebd144f04012008661a81b"
+        "sha256": "3a524a624473851909a1efd4d4175513069b7a184a89fdf376cf29877ac3ae1a"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-079.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-079.b64",
         "order": 79,
         "size": 1048576,
-        "sha256": "754753b017d2e63ae817d6606a6a34125c4e3ee37c0c5bb436dc515ee8d94a75"
+        "sha256": "f0dbac8ac929a64a99b776f4b89670b27ed1bcd4734c0ea9e31c2db232f00629"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-080.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-080.b64",
         "order": 80,
         "size": 1048576,
-        "sha256": "019efb980417fe7a20da304bc12a599a9deb22595ee3136fd18eced9af8cfd9d"
+        "sha256": "6254ccd2c63a7093f64fef740892671fa8670f17ef362ccdf9c258423b2963c9"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-081.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-081.b64",
         "order": 81,
         "size": 1048576,
-        "sha256": "0a2d363ed499fa6047d1589ae72765745f062890b508a1c7d237eaa7333403a7"
+        "sha256": "aded2f26de2bec54553a31dde99bc3e4005e1fdabe799c57647fa2fafd42245b"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-082.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-082.b64",
         "order": 82,
         "size": 1048576,
-        "sha256": "c51f29f567b02ae2272703e6d39021eaa6522fc49c626a50510955d7c7bd90ea"
+        "sha256": "65c5881c268ff36bf37f684a062f06cf2e6cf12ea9ab42b0155d965b4fe28412"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-083.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-083.b64",
         "order": 83,
         "size": 1048576,
-        "sha256": "e833a3c01b55dc9606dc2676d05183c770b78beb1d14ca316dde07205d5adc5b"
+        "sha256": "8fd5e39e8d2116f0db497d8daea43981241fe2286e87303257c1b8e835d86df9"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-084.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-084.b64",
         "order": 84,
         "size": 1048576,
-        "sha256": "df93d524600e11d73f245dc8fc3ffc2f04fb1c68da3c74c2d8105a7cd498aecd"
+        "sha256": "478dee0cd426a01181bb7c0839ce2dd07224ad915a51ae0e9287c9bd2904c53e"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-085.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-085.b64",
         "order": 85,
         "size": 1048576,
-        "sha256": "3aebebae44e9b47e95a0a9d1826976b1c5b29e28fa0f18b0f32787581adc0e5f"
+        "sha256": "a3481a6d3194e9195502c69bb41eb13605f7fb5972789b653dfd91b283abc25b"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-086.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-086.b64",
         "order": 86,
         "size": 1048576,
-        "sha256": "5a3e1068ef7b9ac67caab960bde4649453201e4490df066bda0602b1e5a0d615"
+        "sha256": "1ef70c5dfc45d152d476c688b00ea88a5922e1e10d6847a402fc0fa00be8c9ce"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-087.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-087.b64",
         "order": 87,
         "size": 1048576,
-        "sha256": "ef55ea2e5883fe677b1824d9c5655d38338d447fe03d999d4ef311517ce4d530"
+        "sha256": "45fcef772f70cc4fc3f32000d3949826355a688fcda633942d036c598442dfc9"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-088.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-088.b64",
         "order": 88,
         "size": 1048576,
-        "sha256": "e3cb62d902c34faa6d6960085e85885aace1a2152e37afd8d7bdea70aeb47bf3"
+        "sha256": "03b7b668ca60a61db8860cd20a0715222fdcaefbd04eb0c3d4b18d01c3766289"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-089.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-089.b64",
         "order": 89,
         "size": 1048576,
-        "sha256": "0d889f90600d9b06c915c4da5dc431ab5283f947a685620a9dfd25f2ce62a5ad"
+        "sha256": "fb9da831db8a68c31c017989c4dcb3f2cbf5b20bdfb551781b17f9fe36037839"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-090.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-090.b64",
         "order": 90,
         "size": 1048576,
-        "sha256": "e77f5928df0324c568c02cdcacbb6ec69e206bd787b52384772a5d50feea5c9d"
+        "sha256": "6e6f908301a693a0e17c60894bfe8ff8d94dedc46b87bc0c00622a8e65c4af9b"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-091.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-091.b64",
         "order": 91,
         "size": 1048576,
-        "sha256": "f9ab382e8908bb22a59561e6d9adfd687b5d7de95542559fb8f0ac1aee135c33"
+        "sha256": "71c4b061d46638522010b0e626d8a44e94a4fd063cd16e906b59c38f1411acc0"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-092.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-092.b64",
         "order": 92,
         "size": 1048576,
-        "sha256": "e7af98a795898efd88b878556756cd04dbb1a1998c46559e30e5b8b7b2b70f37"
+        "sha256": "faf360a90db6660ff1116b485e5a2fcd9cd2967643cb740ae6a2091e8a685885"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-093.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-093.b64",
         "order": 93,
         "size": 1048576,
-        "sha256": "b26401c0c7ae5980c097e601cbf17faec552416c7fe5051112c3bb187b28b32f"
+        "sha256": "0f0b3f56183f8ffc9f5f5083fba8a414d09f4d36a52d2d22ca6492aff49e310d"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-094.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-094.b64",
         "order": 94,
         "size": 1048576,
-        "sha256": "d4c2fff916020f7b578f9633083ec3ce26c9122d094a68351958616dd7639418"
+        "sha256": "a30871ee50efa0641eca27175c3888b8b5bcdbd7d5e5a6c33ac51ff64b483389"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-095.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-095.b64",
         "order": 95,
         "size": 1048576,
-        "sha256": "48ace6ce7d4ab686ad19df11ff16eb02d60482e75a50045a5a665ef96f99582f"
+        "sha256": "1814fde90909acecfdbc48dafa240410524c76e49c58f360b52488c1018b2c7b"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-096.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-096.b64",
         "order": 96,
         "size": 1048576,
-        "sha256": "6da891e4610c7d0e4d84106e65ecd4f75449c4bda2a2c12c8e3d4c6d3f723396"
+        "sha256": "8a937e775384e13b06e298ec8825e9f53920ba9f98065d084f36e3a70619040c"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-097.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-097.b64",
         "order": 97,
         "size": 1048576,
-        "sha256": "06c6a1e1623e302ce71e051a1794b527a7c16cdd83e761c9273b52fe407bba14"
+        "sha256": "4af301d51d398215a917484b518b617f10bad7f942da3513ee918c20445a4226"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-098.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-098.b64",
         "order": 98,
         "size": 1048576,
-        "sha256": "270d1e1f4eed4ab3566e935fc17705437e390f548839021c2685277cb07fdb53"
+        "sha256": "6170bdbdd9d12166f72a5a420ccc894aa03da8a38aa4158cdc88735318404253"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-099.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-099.b64",
         "order": 99,
         "size": 1048576,
-        "sha256": "c5ef0f68153578c2773618308fc86fa9962d6b9fe7c11317c4e6b921a526b5cf"
+        "sha256": "15f6758c9f4896b59c3e735cdde31335912b59d266c370efe15c28697f308397"
       },
       {
-        "name": "Pomodoro-Japao-0.5.2-win.zip.part-100.b64",
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-100.b64",
         "order": 100,
-        "size": 395186,
-        "sha256": "35761bbe55c6c2dec65e46ff0e199b2a8d2733019f5c6f37d34271dfdb54f302"
+        "size": 1048576,
+        "sha256": "fa32015517a9f5895537e5dcab6edf8632c5a064a623c6aabe1c46b7ecc6fa45"
+      },
+      {
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-101.b64",
+        "order": 101,
+        "size": 1048576,
+        "sha256": "145bd97719d89bdd361e20b7a099dfb7dec7c07665140129642083493f5f44e2"
+      },
+      {
+        "name": "Pomodoro-Japao-0.5.3-win.zip.part-102.b64",
+        "order": 102,
+        "size": 363322,
+        "sha256": "dc62b66732a8e36019f1c011de06f0ec6bee556f36c84a53e3e0bc48022ae438"
       }
     ]
-  },
-  "notes": "Updater sem Release nem workflow: manifesto + partes .b64 no repo, SHA-256 por parte e total. Postais colecionáveis da v0.5.1."
+  }
 }
