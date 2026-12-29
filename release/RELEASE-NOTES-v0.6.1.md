@@ -1,6 +1,17 @@
-# Pomodoro Japão v0.6.0
+# Pomodoro Japão v0.6.1
 
-Porte para Rust/Tauri sem perder nada: mesma jornada, mesmo progresso, bem menos RAM que o Electron. Hover dos botões sem estalo, locutora com menos reverb e cauda suave, texto da tela não selecionável, volume da voz separado dos efeitos e a estação entrando pelo cenário quando a sessão termina ou para, como se o trem já fosse parar ali.
+## Pomodoro Japão v0.6.1 — performance
+
+A v0.6.0 puxou 419,5 MB de RAM e 16% de CPU no PC do Gabriel — pior
+que o Electron. Esta versão corrige sem perder função nem visual:
+
+- GPU do WebView2 desligada (era 288 MB sozinha); a cena 2D
+  rasteriza por software, como no Electron otimizado.
+- Fim das camadas gigantes promovidas (`will-change`) do parallax.
+- Sem blur sobre a cena animada; sombra do bilhete mais barata.
+- Cena com teto de 30 fps; frenagem suave intacta.
+- Clima animado pausa com a janela oculta/minimizada.
+- Ticket de 16 px não reconstrói o bilhete escondido.
 
 - Setup NSIS por usuário (sem admin): instala em
   `%LOCALAPPDATA%\Pomodoro Japao` (pasta do Tauri; a do Electron era
@@ -16,4 +27,4 @@ Porte para Rust/Tauri sem perder nada: mesma jornada, mesmo progresso, bem menos
   repo de updates, confere o SHA-256 de cada parte e do setup inteiro e
   só então instala. Com sessão em andamento, espera confirmação ou o
   fim da pausa/sessão.
-- SHA-256 do setup: `ec00a8324cf549cfe12dffd11971a1e2f744828eefac402f032180b78a9a5ae3`
+- SHA-256 do setup: `36f912d2d9942a0f61da37c1c516f037b69b7ba34d910b0fb6587d6ea61b6967`

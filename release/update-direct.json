@@ -1,16 +1,16 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.6.0",
-  "tag": "v0.6.0",
+  "version": "0.6.1",
+  "tag": "v0.6.1",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-28T08:39:30.286Z",
+  "generatedAt": "2026-12-29T05:30:22.850Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.6.0-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.1-Setup.exe",
     "kind": "installer",
-    "size": 8352539,
-    "sha256": "ec00a8324cf549cfe12dffd11971a1e2f744828eefac402f032180b78a9a5ae3",
-    "url": "https://github.com/kiritokoseki-sketch/pomodoro-japao-updates/releases/download/v0.6.0/Pomodoro-Japao-0.6.0-Setup.exe"
+    "size": 8354290,
+    "sha256": "36f912d2d9942a0f61da37c1c516f037b69b7ba34d910b0fb6587d6ea61b6967",
+    "url": "https://github.com/kiritokoseki-sketch/pomodoro-japao-updates/releases/download/v0.6.1/Pomodoro-Japao-0.6.1-Setup.exe"
   },
-  "notes": "Porte para Rust/Tauri sem perder nada: mesma jornada, mesmo progresso, bem menos RAM que o Electron. Hover dos botões sem estalo, locutora com menos reverb e cauda suave, texto da tela não selecionável, volume da voz separado dos efeitos e a estação entrando pelo cenário quando a sessão termina ou para, como se o trem já fosse parar ali."
+  "notes": "## Pomodoro Japão v0.6.1 — performance\n\nA v0.6.0 puxou 419,5 MB de RAM e 16% de CPU no PC do Gabriel — pior\nque o Electron. Esta versão corrige sem perder função nem visual:\n\n- GPU do WebView2 desligada (era 288 MB sozinha); a cena 2D\n  rasteriza por software, como no Electron otimizado.\n- Fim das camadas gigantes promovidas (`will-change`) do parallax.\n- Sem blur sobre a cena animada; sombra do bilhete mais barata.\n- Cena com teto de 30 fps; frenagem suave intacta.\n- Clima animado pausa com a janela oculta/minimizada.\n- Ticket de 16 px não reconstrói o bilhete escondido."
 }
