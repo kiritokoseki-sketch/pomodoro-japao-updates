@@ -1,65 +1,65 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.6.1",
-  "tag": "v0.6.1",
+  "version": "0.6.2",
+  "tag": "v0.6.2",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-29T05:30:22.850Z",
+  "generatedAt": "2026-12-29T06:29:36.726Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.6.1-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.2-Setup.exe",
     "kind": "installer",
-    "size": 8354290,
-    "sha256": "36f912d2d9942a0f61da37c1c516f037b69b7ba34d910b0fb6587d6ea61b6967",
+    "size": 8365782,
+    "sha256": "8e2dc689fcfbd32ee5780cbc703677d9e2630d6599246957b768846a40481672",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-001.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "36580a90d962906b031f88d1b25c9d99e540677f951c0f145e0dbb93ee36c849"
+        "sha256": "4e3daa86b0cc3bfeca330b390737f2b76fea88a778a07358a6e297618a52755f"
       },
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-002.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "e083656178d1735fc31f94dd900242c2eb686b1eaef7f2a592f4e4ac41abfb2c"
+        "sha256": "813aad7ac20dcaf6538e43394117d6f8c442c22c17dc03dabe581b60f08ce80f"
       },
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-003.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "6b60d3ccb6a16c6773e8b3008353ea16eef8833f9cb854a2f65616c0c12ff538"
+        "sha256": "8cd5be0b18c691af300e4bb3a699592273671fd38f1a3b7803edf7e1b35204cf"
       },
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-004.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "a85ef616ff9f714b8019b249c55950c4a8c5e5cd00277be1da1327aaf56a2bc9"
+        "sha256": "d257e669721b3f06edffb9c00034d683d0fab8201e3f34cf79006db711d772d4"
       },
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-005.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "febb7ee5d48d1e98262eb810209713d2b95c618965c65b3561d575b32e960f49"
+        "sha256": "5b2310f6ec065a8c3fb08fdf69d957cd2832d0663984f830fb897799073301fe"
       },
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-006.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "37a79bfddb15b662c8843ae7f4b0cac595be7af6fae7c948d1709a7f89356100"
+        "sha256": "a197bc6e14b21a5bc3067c91a084831b4923626c3da3b88874f05ebf16d49a45"
       },
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-007.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "40b7c898fa2e623a9747acc6f2cc58376cd37571f153053a9d98c517400f4c19"
+        "sha256": "620237147d8c0f3dcc5ad00dd41e02ab3970a9c635ff51cf720c4014f0b45405"
       },
       {
-        "name": "Pomodoro-Japao-0.6.1-Setup.exe.part-008.b64",
+        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-008.b64",
         "order": 8,
-        "size": 1014258,
-        "sha256": "fc74061a46649cb0b357ec76905f1328bbabc1d4ae89c315f42b51e2e7cd9a4e"
+        "size": 1025750,
+        "sha256": "f01f4660f8b97696f349d846b090fa551acdb3e200fc78a06819335611322766"
       }
     ]
   },
-  "notes": "## Pomodoro Japão v0.6.1 — performance\n\nA v0.6.0 puxou 419,5 MB de RAM e 16% de CPU no PC do Gabriel — pior\nque o Electron. Esta versão corrige sem perder função nem visual:\n\n- GPU do WebView2 desligada (era 288 MB sozinha); a cena 2D\n  rasteriza por software, como no Electron otimizado.\n- Fim das camadas gigantes promovidas (`will-change`) do parallax.\n- Sem blur sobre a cena animada; sombra do bilhete mais barata.\n- Cena com teto de 30 fps; frenagem suave intacta.\n- Clima animado pausa com a janela oculta/minimizada.\n- Ticket de 16 px não reconstrói o bilhete escondido."
+  "notes": "## Pomodoro Japão v0.6.2 — otimização profunda\n\nA v0.6.1 mediu 141 MB no PC do Gabriel. Esta versão aperta mais,\nsem perder qualidade visual nem função:\n\n- Círculo de 16 px minimizado agora é janela nativa do Windows,\n  sem webview próprio: minimizar libera o renderizador do bilhete.\n  Clique expande, arrastar move, tooltip mostra fase e timer.\n- Camadas do cenário pré-renderizadas em bitmaps cacheados:\n  por frame só move a camada, sem repintar centenas de desenhos.\n  Estação, trem, céu e clima continuam vivos.\n- App minimizado/oculto custa quase nada: sem renderizar, sem\n  buscar clima, buffers de áudio liberados e memória devolvida ao\n  Windows ao minimizar. A locutora continua tocando na hora certa.\n- WebView2 enxuto: um renderizador só, heap JS com teto e\n  recursos que o app não usa desligados.\n\n- Setup NSIS por usuário (sem admin): instala em\n  `%LOCALAPPDATA%\\Pomodoro Japao`, cria atalhos no Desktop e no\n  menu Iniciar e tem desinstalador próprio.\n- Progresso e configurações NÃO são tocados: continuam em\n  `%APPDATA%\\Pomodoro Japao\\pomodoro-japao-state.json`.\n- Requer o WebView2 da Microsoft (já vem no Windows 11 e na\n  maioria dos Windows 10 atualizados; o setup baixa o instalador\n  dele se faltar).\n- Atualização pelo próprio app: baixa as partes de\n  `release/parts/` do repo de updates, confere o SHA-256 de cada\n  parte e do setup inteiro e só então instala. Com sessão em\n  andamento, espera confirmação ou o fim da pausa/sessão."
 }
