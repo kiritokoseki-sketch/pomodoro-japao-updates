@@ -1,65 +1,65 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.6.4",
-  "tag": "v0.6.4",
+  "version": "0.6.5",
+  "tag": "v0.6.5",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-29T07:46:53.944Z",
+  "generatedAt": "2026-12-29T16:13:11.081Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.6.4-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.5-Setup.exe",
     "kind": "installer",
-    "size": 8348178,
-    "sha256": "39f8ea218e3c070c4e0001cf68ec61ea48594f149e1b29080c2261b20ba172b1",
+    "size": 8350203,
+    "sha256": "8173904bc65968ab4078df913fb8703bbccdb3b7399d86bcf06fb03612e2253e",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-001.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "0fad87628ba3f58fefd822e1244264b03a5b2b33db8f0faa72adc55c60b1fb6b"
+        "sha256": "fb9832af2c203ad4b0330caa8b36e451858023932799cc8936ade0f4ad21e9d5"
       },
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-002.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "2087e67f34a6a800168355902940064dfc92a5762d1e767408327fb11583076a"
+        "sha256": "a7f23ac69e09724fe8ef5ec342087573989b15890ca5b21975fec833605aa419"
       },
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-003.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "cddfcc0652678e045554b77a85d600e5c1da30e4e2072b50e00b634f2ef9a007"
+        "sha256": "aad52c4e1df1d4f894f2fa6bf7e28595f0f52af81098513e58bb98845adb2311"
       },
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-004.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "abfa90a6d005c7b0397a3e0f538266b0ae704e7edf8c23ac12623f46340113da"
+        "sha256": "ac6f951606e777f18946b085c9372dc305bd3d9af6785cdbde5c77c1e7aa7f7b"
       },
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-005.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "e8a3488eba2288d069848c3e10bd7fe3d926fba6aabc40252a1ebd9a59586a9a"
+        "sha256": "b25dc0e5c49a8e86ad541f43d162ef80bfc43be179f1b0f463058e6094251f5b"
       },
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-006.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "a951b51640f8c5531037897a46b56e6eec124a2cbc05424438ae9551912f80d1"
+        "sha256": "f7688962b57296459108c79149ca1645e60618861e835d636b49dd8d3a5b7d0f"
       },
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-007.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "4b3c9db2594a543cfdb73e667fbceb293706c8883cfc17cef2217a4a8b9c6093"
+        "sha256": "30034240ce21d9befb9046f5b7e63124a6e3a25e84a8e2dd932cac397e3429fb"
       },
       {
-        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-008.b64",
+        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-008.b64",
         "order": 8,
-        "size": 1008146,
-        "sha256": "b581f445584f79ee2bc3162d185e0451ecffa34100c15ee74f6c72582a062b93"
+        "size": 1010171,
+        "sha256": "be7ae752f0a90c00815eacdf194afa1effefa7708bbed2140e1ef8d211f24dc3"
       }
     ]
   },
-  "notes": "# Pomodoro Japão v0.6.4\n\nFluxo novo, do jeito que o Gabriel pediu: curso primeiro, Anki depois,\ne 5 cards novos antes da revisão.\n\n- **EMBARCAR abre só o curso no Chrome.** O Anki não abre mais no\n  embarque (nem pelo atalho Ctrl+Shift+J).\n- **Aula concluída → fase de adicionar cards.** O app abre o Anki\n  desktop automaticamente e mostra o progresso **X/5** de cards novos\n  de hoje. O timer da revisão não corre nessa fase.\n- **Portão de 5 cards novos:** a revisão só libera com pelo menos 5\n  notas adicionadas hoje no deck configurado (ou em todos os decks, se\n  o campo estiver vazio), contadas de verdade pelo AnkiConnect\n  (`findNotes` + `added:1`). Conta notas, não cards: nota com card\n  duplo frente/verso é uma palavra nova, não duas. Cards adicionados\n  mais cedo no mesmo dia já contam. A contagem atualiza sozinha a cada\n  5 segundos e pelo botão **Conferir**; ao atingir 5, o botão\n  **COMEÇAR REVISÃO** libera e só então o timer corre.\n- Sem os 5, não passa: botão desabilitado e nenhuma rota escondida\n  (estado antigo esperando cards volta para a fase de adicionar).\n  AnkiConnect fora do ar ou Anki que não abre: erro visível com o\n  motivo, contagem nunca fingida.\n- O portão vale **uma vez por dia**: meio trecho + completar o resto,\n  continuar aula/cards e pausas não pedem de novo. Fechar e reabrir no\n  meio da fase volta para ela, sem perder a aula concluída.\n- Som discreto ao entrar na fase e ao liberar a revisão (sem voz nova;\n  a locutora de revisão só fala quando a revisão começa).\n- Progresso e configurações intactos (mesmo arquivo de estado).\n  Sem sistema de bloqueio, como combinado."
+  "notes": "Abrir o app não embarca mais sozinho, e trem parado não come CPU.\n\n- **Bug do embarque fantasma corrigido:** abrir o app com uma sessão\n  salva do dia agora mostra a plataforma com a sessão **pausada**\n  (\"Trem parado.\"), timer parado, curso e Anki fechados, sem locutora\n  de partida. Só o clique em **VOLTAR PRO TREM** ou o atalho\n  Ctrl+Shift+J retoma — e retoma onde parou (aula volta pro curso,\n  cards novos/cards voltam pro Anki, pausa continua pausa). **Parar**\n  desfaz sem punição, inclusive a sessão fantasma que a abertura\n  antiga criou.\n- **Cena parada é estática de verdade:** com o trem assentado na\n  plataforma, as animações ambientes (vento nas árvores, fumaça,\n  chuva, névoa, poças, pulso do mapa) pausam em vez de repintar a\n  cena sem parar. Andando, volta tudo igual, sem perder qualidade.\n- Virar o minuto do relógio do Japão só atualiza o HUD; não\n  reconstrói mais a cena nem os bitmaps a cada 60 segundos.\n- Fluxo da v0.6.4 intacto: EMBARCAR abre só o curso; aula concluída\n  abre o Anki para os 5 cards novos; revisão só depois do portão.\n- Progresso e configurações intactos (mesmo arquivo de estado).\n  Sem sistema de bloqueio, como combinado."
 }
