@@ -1,65 +1,65 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.6.2",
-  "tag": "v0.6.2",
+  "version": "0.6.3",
+  "tag": "v0.6.3",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-29T06:29:36.726Z",
+  "generatedAt": "2026-12-29T07:34:46.177Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.6.2-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.3-Setup.exe",
     "kind": "installer",
-    "size": 8365782,
-    "sha256": "8e2dc689fcfbd32ee5780cbc703677d9e2630d6599246957b768846a40481672",
+    "size": 8344802,
+    "sha256": "c1a992e855c0dfe61558c60e1977079f81c6a66e300a5223434e4736f8c1a664",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-001.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "4e3daa86b0cc3bfeca330b390737f2b76fea88a778a07358a6e297618a52755f"
+        "sha256": "cf69fb8976522608aeb4a7e1f2278a6257bbd0b27180f0e1334fdd099c0dd62a"
       },
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-002.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "813aad7ac20dcaf6538e43394117d6f8c442c22c17dc03dabe581b60f08ce80f"
+        "sha256": "189c4c7a5f1bb032c5c27a79c2dbc2ae4ffdb0767c556eb4513aefc0350fe91e"
       },
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-003.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "8cd5be0b18c691af300e4bb3a699592273671fd38f1a3b7803edf7e1b35204cf"
+        "sha256": "ce67f8fb1a220daf744ca28c2ba0f9707c55612ad07a42c3c88be02f95fd99f8"
       },
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-004.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "d257e669721b3f06edffb9c00034d683d0fab8201e3f34cf79006db711d772d4"
+        "sha256": "05b1860f265e01bd76eddfc594ca4769c50d377f5a50bab08a4eafb56ef1777b"
       },
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-005.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "5b2310f6ec065a8c3fb08fdf69d957cd2832d0663984f830fb897799073301fe"
+        "sha256": "5cd00f3d11738d270c07f405a064b5af3466f64e2762caac080a1e67ed684b51"
       },
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-006.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "a197bc6e14b21a5bc3067c91a084831b4923626c3da3b88874f05ebf16d49a45"
+        "sha256": "253d712f7733bff936c74b3f7bb0e36d78d92b2a1777ee226c40203fa0130e83"
       },
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-007.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "620237147d8c0f3dcc5ad00dd41e02ab3970a9c635ff51cf720c4014f0b45405"
+        "sha256": "eda229736620f3370bff064d49250a59058f861ad11a9e48b838910839c436a4"
       },
       {
-        "name": "Pomodoro-Japao-0.6.2-Setup.exe.part-008.b64",
+        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-008.b64",
         "order": 8,
-        "size": 1025750,
-        "sha256": "f01f4660f8b97696f349d846b090fa551acdb3e200fc78a06819335611322766"
+        "size": 1004770,
+        "sha256": "1d385b37f2035741f8e9e11f10259ae8d59cbf0b34a795830e36467a7de0d8b7"
       }
     ]
   },
-  "notes": "## Pomodoro Japão v0.6.2 — otimização profunda\n\nA v0.6.1 mediu 141 MB no PC do Gabriel. Esta versão aperta mais,\nsem perder qualidade visual nem função:\n\n- Círculo de 16 px minimizado agora é janela nativa do Windows,\n  sem webview próprio: minimizar libera o renderizador do bilhete.\n  Clique expande, arrastar move, tooltip mostra fase e timer.\n- Camadas do cenário pré-renderizadas em bitmaps cacheados:\n  por frame só move a camada, sem repintar centenas de desenhos.\n  Estação, trem, céu e clima continuam vivos.\n- App minimizado/oculto custa quase nada: sem renderizar, sem\n  buscar clima, buffers de áudio liberados e memória devolvida ao\n  Windows ao minimizar. A locutora continua tocando na hora certa.\n- WebView2 enxuto: um renderizador só, heap JS com teto e\n  recursos que o app não usa desligados.\n\n- Setup NSIS por usuário (sem admin): instala em\n  `%LOCALAPPDATA%\\Pomodoro Japao`, cria atalhos no Desktop e no\n  menu Iniciar e tem desinstalador próprio.\n- Progresso e configurações NÃO são tocados: continuam em\n  `%APPDATA%\\Pomodoro Japao\\pomodoro-japao-state.json`.\n- Requer o WebView2 da Microsoft (já vem no Windows 11 e na\n  maioria dos Windows 10 atualizados; o setup baixa o instalador\n  dele se faltar).\n- Atualização pelo próprio app: baixa as partes de\n  `release/parts/` do repo de updates, confere o SHA-256 de cada\n  parte e do setup inteiro e só então instala. Com sessão em\n  andamento, espera confirmação ou o fim da pausa/sessão."
+  "notes": "# Pomodoro Japão v0.6.3\n\nCorreção urgente do EMBARCAR + remoção do menu flutuante.\n\n- **EMBARCAR volta a abrir Anki e Chrome.** Causa do bug: o comando\n  que criava a janela do menu flutuante travava a thread principal\n  do app no Windows (deadlock conhecido do WebView2 ao criar janela\n  em comando síncrono), e os comandos de abrir Anki/Chrome, que\n  vinham depois, nunca rodavam — sem nenhum aviso na tela.\n- **Menu flutuante removido de vez** (bilhete e círculo de 16 px),\n  a pedido do Gabriel. A sessão vive na janela principal; minimizada\n  ou atrás do Chrome, timer, plim-plom e locutora seguem tocando.\n- Abrir Anki/Chrome agora é independente e, se falhar, o motivo\n  aparece na tela (nunca silêncio, nunca trava o embarque).\n- Otimizações mantidas: GPU do WebView2 desligada, cena em bitmaps,\n  segundo plano leve. Saíram só os ajustes que existiam para o menu\n  flutuante (`--renderer-process-limit=1` e teto de heap JS).\n- Progresso e configurações intactos (mesmo arquivo de estado).\n  Sem sistema de bloqueio, como combinado."
 }
