@@ -1,65 +1,65 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.6.7",
-  "tag": "v0.6.7",
+  "version": "0.6.8",
+  "tag": "v0.6.8",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-29T17:27:47.835Z",
+  "generatedAt": "2026-12-29T17:57:42.073Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.6.7-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.8-Setup.exe",
     "kind": "installer",
-    "size": 8368240,
-    "sha256": "53fd07c2a504bf07b670b9fb65a680d410cfb08cc96ec8927a13be7da013f4c0",
+    "size": 8371525,
+    "sha256": "8d1473442a2730f3d1184f5fd4fa99957a05efa1eeef8de6bfedd68cd1c77337",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-001.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "0cefc0e64d35f53c4575ddac398f2d79a09b5e9fae0ae37f1a08713cf6bbeba4"
+        "sha256": "348e8e61c05fd0fc1e3f000bfd47e0c45b073d2c566a463c728207671a2bd536"
       },
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-002.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "050f32a2dd3cf20df081714e259cf8cdd6472f1df96c3508485d5196fde7bf0e"
+        "sha256": "73ae40994744c99cb4a39cca7b3eea90e4eb044af31a327fc919548fefaf9f44"
       },
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-003.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "69c2821cca539fa155709c3b513138359f3f1a4401aaa697be070043d57956f9"
+        "sha256": "6e747855d4604034852985c7597b2b2e7ab745bbc51eba57120c64cca4d3e11f"
       },
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-004.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "a279ddcc76707e2209f0bbf4150228457f18476dbc9128d209c1a49a4d2ec0a3"
+        "sha256": "32755af614f8c5ef578ab80fcdf6f41151061336fa7d629ced94f674ec1a9af2"
       },
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-005.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "28b27bd63128b21df0a84e798f3915a5ea94d16c8b662210057c913e9713fc21"
+        "sha256": "4bf063055ec8d13df8ba435c00ae42b96861a9bb604d70fed422403836bf7ea6"
       },
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-006.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "7bf4d4e1db8e2cba83ee669f69e460033cbf142bbb76a31aa9adb5d59b756150"
+        "sha256": "3352059fd34906a19fc133582b5b0ed43ef04085e8ff5fbb102bd5242643e8fe"
       },
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-007.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "0ba4a850c2f1f0645de0a08d1289a7aa1a25f0c2e5fc1befc263ebd8970a9804"
+        "sha256": "32736ced6dca74a0ed2a0cb867f791a093e7ccd7acdf6ddafdedc19e0521271c"
       },
       {
-        "name": "Pomodoro-Japao-0.6.7-Setup.exe.part-008.b64",
+        "name": "Pomodoro-Japao-0.6.8-Setup.exe.part-008.b64",
         "order": 8,
-        "size": 1028208,
-        "sha256": "dc6f9cafd2b5b8826a28104a52bc42f2373cc3f3e9e4fa2f11a7b0016eb27ac0"
+        "size": 1031493,
+        "sha256": "c8bdee16d122b7fe95f6088c772772741eb9b351b26b2db37015e520e56a54e6"
       }
     ]
   },
-  "notes": "# Pomodoro Japão v0.6.7\n\n- Sem flicker ao abrir Configurações (e Álbum/Diário/Desvios): a\n  gaveta não reconstrói mais a cena do trem. Voltar do mapa geral\n  também não pisca, e redimensionar a janela troca a cena sem frame\n  em branco.\n- Bloqueio fase 1 continua: Bloco de Notas fecha enquanto o dia não\n  estiver concluído, com Destravar de emergência nas Configurações.\n  Roblox/Opera GX ainda NÃO são bloqueados.\n\n- Setup NSIS por usuário (sem admin): instala em\n  `%LOCALAPPDATA%\\Pomodoro Japao` (pasta do Tauri; a do Electron era\n  `%LOCALAPPDATA%\\Programs\\Pomodoro Japao`), cria atalhos no Desktop e\n  no menu Iniciar e tem desinstalador próprio.\n- Progresso e configurações NÃO são tocados: continuam em\n  `%APPDATA%\\Pomodoro Japao\\pomodoro-japao-state.json`, o mesmo arquivo\n  do Electron. Instalar por cima (ou voltar para o Electron) mantém a\n  jornada, os carimbos, os tickets e as configurações.\n- Requer o WebView2 da Microsoft (já vem no Windows 11 e na maioria dos\n  Windows 10 atualizados; o setup baixa o instalador dele se faltar).\n- Atualização pelo próprio app: baixa as partes de `release/parts/` do\n  repo de updates, confere o SHA-256 de cada parte e do setup inteiro e\n  só então instala. Com sessão em andamento, espera confirmação ou o\n  fim da pausa/sessão."
+  "notes": "- Atualizar apaga o setup anterior: ao abrir a versão nova, setups\n  `Pomodoro-Japao-X.Y.Z-Setup.exe` de versões anteriores somem da pasta\n  Downloads (onde o updater grava). O setup da versão atual, versões\n  futuras e qualquer outro arquivo ficam. Instalou manual de outra\n  pasta, aquele arquivo não é caçado.\n- Fumaça do Sakurajima presa ao vulcão: ela ficava flutuando no canto\n  superior direito enquanto a paisagem andava. Agora anda junto.\n- Animações menos travadas: o limitador de fps caía para 20 num pico\n  qualquer e nunca voltava; agora ele tenta voltar aos 30 sozinho.\n- Anki já aberto não é lançado de novo (era o erro \"Anki already open,\n  or media currently syncing\"): se ele já estiver rodando ou\n  sincronizando, o app só usa o que já está aberto.\n- Bloqueio fase 1 continua: Bloco de Notas fecha enquanto o dia não\n  estiver concluído, com Destravar de emergência nas Configurações.\n  Roblox/Opera GX ainda NÃO são bloqueados."
 }
