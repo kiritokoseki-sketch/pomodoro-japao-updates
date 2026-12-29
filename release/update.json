@@ -1,65 +1,65 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.6.3",
-  "tag": "v0.6.3",
+  "version": "0.6.4",
+  "tag": "v0.6.4",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-29T07:34:46.177Z",
+  "generatedAt": "2026-12-29T07:46:53.944Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.6.3-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.4-Setup.exe",
     "kind": "installer",
-    "size": 8344802,
-    "sha256": "c1a992e855c0dfe61558c60e1977079f81c6a66e300a5223434e4736f8c1a664",
+    "size": 8348178,
+    "sha256": "39f8ea218e3c070c4e0001cf68ec61ea48594f149e1b29080c2261b20ba172b1",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-001.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "cf69fb8976522608aeb4a7e1f2278a6257bbd0b27180f0e1334fdd099c0dd62a"
+        "sha256": "0fad87628ba3f58fefd822e1244264b03a5b2b33db8f0faa72adc55c60b1fb6b"
       },
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-002.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "189c4c7a5f1bb032c5c27a79c2dbc2ae4ffdb0767c556eb4513aefc0350fe91e"
+        "sha256": "2087e67f34a6a800168355902940064dfc92a5762d1e767408327fb11583076a"
       },
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-003.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "ce67f8fb1a220daf744ca28c2ba0f9707c55612ad07a42c3c88be02f95fd99f8"
+        "sha256": "cddfcc0652678e045554b77a85d600e5c1da30e4e2072b50e00b634f2ef9a007"
       },
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-004.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "05b1860f265e01bd76eddfc594ca4769c50d377f5a50bab08a4eafb56ef1777b"
+        "sha256": "abfa90a6d005c7b0397a3e0f538266b0ae704e7edf8c23ac12623f46340113da"
       },
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-005.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "5cd00f3d11738d270c07f405a064b5af3466f64e2762caac080a1e67ed684b51"
+        "sha256": "e8a3488eba2288d069848c3e10bd7fe3d926fba6aabc40252a1ebd9a59586a9a"
       },
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-006.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "253d712f7733bff936c74b3f7bb0e36d78d92b2a1777ee226c40203fa0130e83"
+        "sha256": "a951b51640f8c5531037897a46b56e6eec124a2cbc05424438ae9551912f80d1"
       },
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-007.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "eda229736620f3370bff064d49250a59058f861ad11a9e48b838910839c436a4"
+        "sha256": "4b3c9db2594a543cfdb73e667fbceb293706c8883cfc17cef2217a4a8b9c6093"
       },
       {
-        "name": "Pomodoro-Japao-0.6.3-Setup.exe.part-008.b64",
+        "name": "Pomodoro-Japao-0.6.4-Setup.exe.part-008.b64",
         "order": 8,
-        "size": 1004770,
-        "sha256": "1d385b37f2035741f8e9e11f10259ae8d59cbf0b34a795830e36467a7de0d8b7"
+        "size": 1008146,
+        "sha256": "b581f445584f79ee2bc3162d185e0451ecffa34100c15ee74f6c72582a062b93"
       }
     ]
   },
-  "notes": "# Pomodoro Japão v0.6.3\n\nCorreção urgente do EMBARCAR + remoção do menu flutuante.\n\n- **EMBARCAR volta a abrir Anki e Chrome.** Causa do bug: o comando\n  que criava a janela do menu flutuante travava a thread principal\n  do app no Windows (deadlock conhecido do WebView2 ao criar janela\n  em comando síncrono), e os comandos de abrir Anki/Chrome, que\n  vinham depois, nunca rodavam — sem nenhum aviso na tela.\n- **Menu flutuante removido de vez** (bilhete e círculo de 16 px),\n  a pedido do Gabriel. A sessão vive na janela principal; minimizada\n  ou atrás do Chrome, timer, plim-plom e locutora seguem tocando.\n- Abrir Anki/Chrome agora é independente e, se falhar, o motivo\n  aparece na tela (nunca silêncio, nunca trava o embarque).\n- Otimizações mantidas: GPU do WebView2 desligada, cena em bitmaps,\n  segundo plano leve. Saíram só os ajustes que existiam para o menu\n  flutuante (`--renderer-process-limit=1` e teto de heap JS).\n- Progresso e configurações intactos (mesmo arquivo de estado).\n  Sem sistema de bloqueio, como combinado."
+  "notes": "# Pomodoro Japão v0.6.4\n\nFluxo novo, do jeito que o Gabriel pediu: curso primeiro, Anki depois,\ne 5 cards novos antes da revisão.\n\n- **EMBARCAR abre só o curso no Chrome.** O Anki não abre mais no\n  embarque (nem pelo atalho Ctrl+Shift+J).\n- **Aula concluída → fase de adicionar cards.** O app abre o Anki\n  desktop automaticamente e mostra o progresso **X/5** de cards novos\n  de hoje. O timer da revisão não corre nessa fase.\n- **Portão de 5 cards novos:** a revisão só libera com pelo menos 5\n  notas adicionadas hoje no deck configurado (ou em todos os decks, se\n  o campo estiver vazio), contadas de verdade pelo AnkiConnect\n  (`findNotes` + `added:1`). Conta notas, não cards: nota com card\n  duplo frente/verso é uma palavra nova, não duas. Cards adicionados\n  mais cedo no mesmo dia já contam. A contagem atualiza sozinha a cada\n  5 segundos e pelo botão **Conferir**; ao atingir 5, o botão\n  **COMEÇAR REVISÃO** libera e só então o timer corre.\n- Sem os 5, não passa: botão desabilitado e nenhuma rota escondida\n  (estado antigo esperando cards volta para a fase de adicionar).\n  AnkiConnect fora do ar ou Anki que não abre: erro visível com o\n  motivo, contagem nunca fingida.\n- O portão vale **uma vez por dia**: meio trecho + completar o resto,\n  continuar aula/cards e pausas não pedem de novo. Fechar e reabrir no\n  meio da fase volta para ela, sem perder a aula concluída.\n- Som discreto ao entrar na fase e ao liberar a revisão (sem voz nova;\n  a locutora de revisão só fala quando a revisão começa).\n- Progresso e configurações intactos (mesmo arquivo de estado).\n  Sem sistema de bloqueio, como combinado."
 }
