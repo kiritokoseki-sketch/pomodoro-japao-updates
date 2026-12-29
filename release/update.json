@@ -1,65 +1,65 @@
 {
   "schema": 3,
   "app": "pomodoro-japao",
-  "version": "0.6.5",
-  "tag": "v0.6.5",
+  "version": "0.6.6",
+  "tag": "v0.6.6",
   "repo": "kiritokoseki-sketch/pomodoro-japao-updates",
-  "generatedAt": "2026-12-29T16:13:11.081Z",
+  "generatedAt": "2026-12-29T17:06:52.974Z",
   "asset": {
-    "name": "Pomodoro-Japao-0.6.5-Setup.exe",
+    "name": "Pomodoro-Japao-0.6.6-Setup.exe",
     "kind": "installer",
-    "size": 8350203,
-    "sha256": "8173904bc65968ab4078df913fb8703bbccdb3b7399d86bcf06fb03612e2253e",
+    "size": 8370044,
+    "sha256": "6dfca60cdda71c2782ed85210d0967ab60274e7d2a0f100c8497c58c596593c7",
     "parts": [
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-001.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-001.b64",
         "order": 1,
         "size": 1048576,
-        "sha256": "fb9832af2c203ad4b0330caa8b36e451858023932799cc8936ade0f4ad21e9d5"
+        "sha256": "1ebb583ebe5778b8391f7ed1e571c3aea4c1ffa5581c74a260e79fa7c8f5cdbd"
       },
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-002.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-002.b64",
         "order": 2,
         "size": 1048576,
-        "sha256": "a7f23ac69e09724fe8ef5ec342087573989b15890ca5b21975fec833605aa419"
+        "sha256": "9644071b3f4907f4530b7c1194f48e7852e05974f069a483079c34be1c35f532"
       },
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-003.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-003.b64",
         "order": 3,
         "size": 1048576,
-        "sha256": "aad52c4e1df1d4f894f2fa6bf7e28595f0f52af81098513e58bb98845adb2311"
+        "sha256": "7587dcc4acdc9870a87e1c0a848def4116e9cfb56b1e89bb24de93a0f0d3a361"
       },
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-004.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-004.b64",
         "order": 4,
         "size": 1048576,
-        "sha256": "ac6f951606e777f18946b085c9372dc305bd3d9af6785cdbde5c77c1e7aa7f7b"
+        "sha256": "2899e62443ffebfcb5959aa6ccd271b35ff908b5d8c3cf630f334270055d9764"
       },
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-005.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-005.b64",
         "order": 5,
         "size": 1048576,
-        "sha256": "b25dc0e5c49a8e86ad541f43d162ef80bfc43be179f1b0f463058e6094251f5b"
+        "sha256": "a2063dbc8b6fdb7a6ba55ec23dd5e710cd800838af215260cff9e4a547a46f50"
       },
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-006.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-006.b64",
         "order": 6,
         "size": 1048576,
-        "sha256": "f7688962b57296459108c79149ca1645e60618861e835d636b49dd8d3a5b7d0f"
+        "sha256": "eacf39503b2fba7b50302d36859e463652c874629f1c5682f35e3cdbdf2d43e1"
       },
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-007.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-007.b64",
         "order": 7,
         "size": 1048576,
-        "sha256": "30034240ce21d9befb9046f5b7e63124a6e3a25e84a8e2dd932cac397e3429fb"
+        "sha256": "9da46c750253fbc236db26ea0d9003e871163db6687622132d85f1878fafe43e"
       },
       {
-        "name": "Pomodoro-Japao-0.6.5-Setup.exe.part-008.b64",
+        "name": "Pomodoro-Japao-0.6.6-Setup.exe.part-008.b64",
         "order": 8,
-        "size": 1010171,
-        "sha256": "be7ae752f0a90c00815eacdf194afa1effefa7708bbed2140e1ef8d211f24dc3"
+        "size": 1030012,
+        "sha256": "e7f5a0ed3c955f7e75040ad2ac54ce540eda4db77ec5b63f6b8118661e2a48fc"
       }
     ]
   },
-  "notes": "Abrir o app não embarca mais sozinho, e trem parado não come CPU.\n\n- **Bug do embarque fantasma corrigido:** abrir o app com uma sessão\n  salva do dia agora mostra a plataforma com a sessão **pausada**\n  (\"Trem parado.\"), timer parado, curso e Anki fechados, sem locutora\n  de partida. Só o clique em **VOLTAR PRO TREM** ou o atalho\n  Ctrl+Shift+J retoma — e retoma onde parou (aula volta pro curso,\n  cards novos/cards voltam pro Anki, pausa continua pausa). **Parar**\n  desfaz sem punição, inclusive a sessão fantasma que a abertura\n  antiga criou.\n- **Cena parada é estática de verdade:** com o trem assentado na\n  plataforma, as animações ambientes (vento nas árvores, fumaça,\n  chuva, névoa, poças, pulso do mapa) pausam em vez de repintar a\n  cena sem parar. Andando, volta tudo igual, sem perder qualidade.\n- Virar o minuto do relógio do Japão só atualiza o HUD; não\n  reconstrói mais a cena nem os bitmaps a cada 60 segundos.\n- Fluxo da v0.6.4 intacto: EMBARCAR abre só o curso; aula concluída\n  abre o Anki para os 5 cards novos; revisão só depois do portão.\n- Progresso e configurações intactos (mesmo arquivo de estado).\n  Sem sistema de bloqueio, como combinado."
+  "notes": "# Pomodoro Japão v0.6.6\n\n- Cena andando muito mais leve: camadas HTML compostas em vez de\n  repintar o SVG inteiro em software a cada frame (medição local:\n  ~4× menos CPU, 30 fps segurados). GPU continua desligada.\n- Bloqueio fase 1 (teste): o Bloco de Notas fecha sozinho enquanto o\n  dia de estudo não estiver concluído. Dia concluído ou dia livre\n  libera. Botão **Destravar de emergência** nas Configurações desliga\n  pelo resto do dia; amanhã religa sozinho. Fechar o app encerra a\n  vigilância. Atenção: texto não salvo no Bloco de Notas se perde.\n- Roblox/Opera GX ainda NÃO são bloqueados."
 }
